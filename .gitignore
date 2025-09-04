@@ -40,3 +40,12 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+
+/src
+/azure-pipelines.yml
+/.gitignore
+/README.md
+/package.json
+/angular.json
+/tsconfig*.json

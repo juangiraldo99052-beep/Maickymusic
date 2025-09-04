@@ -1,1 +1,27 @@
-/* You can add global styles to this file, and also import other style files */
+/* Paleta GlobalHitMusic */
+:root{
+  --ghm-bg: #0b0b13;
+  --ghm-surface: #131327;
+  --ghm-primary: #7c4dff;  /* morado neon */
+  --ghm-accent: #00e5ff;   /* cian neon */
+  --ghm-text: #e5e7eb;
+  --ghm-muted: #9aa0a6;
+  --ghm-border: rgba(255,255,255,.08);
+  --ghm-grad: linear-gradient(135deg, #11133a 0%, #0b0b13 60%, #0a2a3d 100%);
+}
+
+/* Reset básico */
+html, body { height: 100%; background: var(--ghm-bg); color: var(--ghm-text); }
+body { margin: 0; font-family: Inter, Roboto, "Helvetica Neue", Arial, sans-serif; }
+
+/* Tarjetas y contenedores */
+.ghm-card{
+  background: var(--ghm-surface);
+  border: 1px solid var(--ghm-border);
+  border-radius: 16px;
+  padding: 16px;
+}
+
+/* Scrollbar discreto */
+*::-webkit-scrollbar{height:8px;width:8px}
+*::-webkit-scrollbar-thumb{background:#2b2b3f;border-radius:8px}
